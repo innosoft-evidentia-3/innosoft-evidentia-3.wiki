@@ -20,3 +20,7 @@
 * Total de tiempo empleado en reuniones virtuales: 2 horas
 
 ##Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+#ACTA 2022-10
+* Asistentes: Carmen Galván López, Miguel Ángel Gómez Gómez, Juan Carlos Gómez Ramírez, Gonzalo Martínez Martínez, Pedro Parrilla Bascón, Álvaro Vázquez Ortiz.
+* Acuerdos tomados:
+** algo
