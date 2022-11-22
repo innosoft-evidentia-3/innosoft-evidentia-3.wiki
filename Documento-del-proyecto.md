@@ -13,8 +13,8 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Galván López, Carmen](https://github.com/carmengl00) | 60 | XX | YY | ZZ |Tablero Kanban #111| Descripción breve 
-[Gómez Gómez, Miguel Ángel](https://github.com/migueegomez7) | 60 | XX | YY | ZZ |Tablero Kanban #111| Descripción breve 
+[Galván López, Carmen](https://github.com/carmengl00) | 60 | XX | YY | ZZ |Tablero Kanban #111| Integrar un tablero Kanban 
+[Gómez Gómez, Miguel Ángel](https://github.com/migueegomez7) | 60 | XX | YY | ZZ |Tablero Kanban #111| Integrar un tablero Kanban 
 [Gómez Ramírez, Juan Carlos](https://github.com/juagomram) | 60 | XX | YY | ZZ |File manager avanzado #114| Implementar un File Manager que permita ver todos los archivos de todas las evidencias subidos por un alumno 
 [Martínez Martínez, Gonzalo](https://github.com/gonmarmar5) | 60 | 10 | 406 | 2 | Herramienta de time tracker integrada#123 | Se propone implementar una herramienta de seguimiento de tiempo estilo Clockify, que permita crear una nueva tarea y empezar a correr el reloj, parar en cualquier momento y generar un informe 
 [Parrilla Bascón, Pedro](https://github.com/pedparbas) | 60 | XX | YY | ZZ |File manager avanzado #114| Implementar un File Manager que permita ver todos los archivos de todas las evidencias subidos por un alumno 
