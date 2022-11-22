@@ -19,4 +19,4 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Martínez Martínez, Gonzalo](https://github.com/gonmarmar5) | 60 | XX | YY | ZZ | Herramienta de time trucker integrada#123 | Descripción breve 
 [Parrilla Bascón, Pedro](https://github.com/pedparbas) | 60 | XX | YY | ZZ |File manager avanzado #114| Descripción breve 
 [Vázquez Ortiz, Álvaro](https://github.com/alvvazort) | 60 | XX | YY | ZZ | Herramienta de time trucker integrada#123 | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 360 | tXX | tYY | tZZ | Issues: #111, #114, #123 | Descripción breve 
