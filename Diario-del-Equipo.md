@@ -20,12 +20,12 @@
 * Total de tiempo empleado en reuniones virtuales: 2 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2022-10
+## ACTA 2022-1
 * Asistentes: Carmen Galván López, Miguel Ángel Gómez Gómez, Juan Carlos Gómez Ramírez, Gonzalo Martínez Martínez, Pedro Parrilla Bascón, Álvaro Vázquez Ortiz.
 * Acuerdos tomados:
-1. Acuerdo 2021-10-19: Uso de clockify para el track de las horas
-2. Acuerdo 2021-10-19: Una rama por issue, dos personas trabajando sobre cada rama, y una persona externa lo revisa
-3. Acuerdo 2021-10-19: Una issue se puede cerrar cuando se cumpla la funcionalidad en su totalidad, se hayan hecho los tests pertinentes y se haya aprobado por un revisor.
-4. Acuerdo 2021-10-19: politica de commits impersonal, seguimos el siguiente formato. feat(nueva funcionalidad), style(formato general de código), refact(refactorización de código), test(añadir tests), fix(correcciones), docs(relacionado a documentación)
-5. Acuerdo 2021-10-19: las ramas se llamarán "nombreIssue#XXX", donde XXX es el numero de la issue a desarrollar 
+1. Acuerdo 2022-1-01: Uso de clockify para el track de las horas
+2. Acuerdo 2022-1-02: Una rama por issue, dos personas trabajando sobre cada rama, y una persona externa lo revisa
+3. Acuerdo 2022-1-03: Una issue se puede cerrar cuando se cumpla la funcionalidad en su totalidad, se hayan hecho los tests pertinentes y se haya aprobado por un revisor.
+4. Acuerdo 2022-1-04: politica de commits impersonal, seguimos el siguiente formato. feat(nueva funcionalidad), style(formato general de código), refact(refactorización de código), test(añadir tests), fix(correcciones), docs(relacionado a documentación)
+5. Acuerdo 2022-1-05: las ramas se llamarán "nombreIssue#XXX", donde XXX es el numero de la issue a desarrollar 
 
