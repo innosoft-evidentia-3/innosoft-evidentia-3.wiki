@@ -12,5 +12,5 @@
 * Vázquez Ortiz, Álvaro
 
 ### Enlaces de interés:
-* Repositorio (https://github.com/innosoft-evidentia-3/innosoft-evidentia-3)
+* [Repositorio] (https://github.com/innosoft-evidentia-3/innosoft-evidentia-3)
 * Sistema desplegado ()
