@@ -13,4 +13,4 @@
 
 ### Enlaces de interés:
 * [Repositorio](https://github.com/innosoft-evidentia-3/innosoft-evidentia-3)
-* Sistema desplegado ()
+* [Diario de equipo](https://github.com/innosoft-evidentia-3/innosoft-evidentia-3/wiki/Diario-del-Equipo)
