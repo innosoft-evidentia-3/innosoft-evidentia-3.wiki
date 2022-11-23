@@ -29,3 +29,9 @@
 4. Acuerdo 2022-1-04: politica de commits impersonal, seguimos el siguiente formato. feat(nueva funcionalidad), style(formato general de código), refact(refactorización de código), test(añadir tests), fix(correcciones), docs(relacionado a documentación)
 5. Acuerdo 2022-1-05: las ramas se llamarán "nombreIssue#XXX", donde XXX es el numero de la issue a desarrollar 
 
+## ACTA 2022-2
+* Asistentes: Carmen Galván López, Miguel Ángel Gómez Gómez, Juan Carlos Gómez Ramírez, Gonzalo Martínez Martínez, Pedro Parrilla Bascón, Álvaro Vázquez Ortiz.
+* Acuerdos tomados:
+1. Acuerdo 2022-2-01: Una vez resuelto el formulario y los documentos a entregar seguiremos trabajando en las tareas.
+2. Acuerdo 2022-2-02: Se va a intentar terminar la tarea de Tablero Kanban para el M-2.
+3. Acuerdo 2022-2-03: Las tareas de "Re-asociar una evidencia #116" , "Guardado automático #110" y "Añadir errores a la wiki apartado 'Problemas Típicos'" se harán para el M-3.
