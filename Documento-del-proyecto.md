@@ -1,9 +1,4 @@
-# Innosoft-evidentia-3
-* Grupo 2 - Tarde
-* Curso escolar: 2022/2023
-* Asignatura: Evolución y gestión de la configuración
-
-## indicadores del proyecto
+# Indicadores del proyecto
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
