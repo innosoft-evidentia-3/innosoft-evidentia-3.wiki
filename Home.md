@@ -3,13 +3,13 @@
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
-## Miembros del equipo
-* Galván López, Carmen
-* Gómez Gómez, Miguel Ángel
-* Gómez Ramírez, Juan Carlos
-* Martínez Martínez, Gonzalo
-* Parrilla Bascón, Pedro
-* Vázquez Ortiz, Álvaro
+Miembro | Implicación 
+Galván López, Carmen | 10
+Gómez Gómez, Miguel Ángel | 10
+Gómez Ramírez, Juan Carlos | 10
+Martínez Martínez, Gonzalo | 10
+Parrilla Bascón, Pedro | 10
+Vázquez Ortiz, Álvaro | 10
 
 ### Enlaces de interés:
 * [Repositorio](https://github.com/innosoft-evidentia-3/innosoft-evidentia-3)
