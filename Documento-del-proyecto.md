@@ -10,4 +10,6 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Vázquez Ortiz, Álvaro](https://github.com/alvvazort) | 60 | 13 | 724 | 2 | 1 | Se propone implementar una herramienta de seguimiento de tiempo estilo Clockify, que permita crear una nueva tarea y empezar a correr el reloj, parar en cualquier momento y generar un informe 
 **TOTAL** | 360 | 53 | 1448 | 2 | 4 | Descripción breve 
 
-## Resumen ejecutivo
+# Resumen ejecutivo
+
+El actual apartado, recogerá los aspectos realizados y los datos mas relevantes sobre el proyecto. 
