@@ -3,7 +3,8 @@
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
-Miembro | Implicación 
+Miembro | Implicación |
+------------- | ------------- | 
 Galván López, Carmen | 10
 Gómez Gómez, Miguel Ángel | 10
 Gómez Ramírez, Juan Carlos | 10
