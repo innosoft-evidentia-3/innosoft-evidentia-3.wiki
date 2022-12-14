@@ -3,14 +3,7 @@
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
-## Miembros del equipo
-* Galván López, Carmen
-* Gómez Gómez, Miguel Ángel
-* Gómez Ramírez, Juan Carlos
-* Martínez Martínez, Gonzalo
-* Parrilla Bascón, Pedro
-* Vázquez Ortiz, Álvaro
-
+## indicadores del proyecto
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
