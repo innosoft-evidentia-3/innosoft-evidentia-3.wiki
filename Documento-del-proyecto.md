@@ -64,4 +64,34 @@ End date: Fecha del momento en el que se ha terminado de realizar la tarea
 Esta entidad “tasks” es la que contendría en un futuro toda la información relativa a una tarea. Posteriormente se creó la vista “list.blade.php” en la carpeta “resources/views/task” que mostraría toda la información relativa a la creación de una tarea, que estaría compuesto por el título y descripción de la tarea a crear y un cronómetro que marca el tiempo transcurrido. Además esta vista incluiría en un futuro el listado de las tareas creadas por el usuario y su exportación en los formatos csv, xlsx y pdf, en el que, para el funcionamiento de estas exportaciones, se creó el archivo “MyTaskExport.php”. El listado de tareas permite acceder, mediante un click sobre una tarea específica, a una vista detallada (“view.blade.php”) de la tarea seleccionada donde se permite al usuario mediante dos botones editar todos los atributos relevantes de la tarea y su borrado. 
 Se creó el archivo “edit.blade.php”, el cual consistía en una vista que permitía al usuario editar la tarea. En este formulario de edición, se comprueban las restricciones antes de realizar las modificaciones, entre ellas, se comprueba que la fecha fin de la tarea no es anterior a la fecha inicio, se restringe que el título o la descripción no esté en blanco, y se calcula la duración de la tarea en base a la fecha inicio y la fecha fin.
 Para tanto la creación, como la edición, borrado y listado de las tareas fue necesario la creación del archivo “TaskController.php” el cual, mediante distintas funciones, permitiría el correcto funcionamiento y comprobación de las funcionalidades anteriormente descritas.
-Mientras se desarrollaba el modelo y las funcionalidades se fueron realizando diferentes test (test/Feature/TaskTest.php) que permitieron que no se cometiesen errores durante el desarrollo y comprobar el correcto funcionamiento del mismo .
+Mientras se desarrollaba el modelo y las funcionalidades se fueron realizando diferentes test (test/Feature/TaskTest.php) que permitieron que no se cometiesen errores durante el desarrollo y comprobar el correcto funcionamiento del mismo.
+
+* Visión global del proceso de desarrollo
+Para seguir el proceso de desarrollo seguido durante la realización de este proyecto, se expondrá como se ha seguido el procedimiento general para cada uno de los incrementos realizados. 
+
+Antes de comenzar a implementar se realizó una reunión para decidir las issues que se iban a realizar, sacadas de https://github.com/drorganvidez/evidentia/issues, y al elegirlas, optamos por realizar 3 y dejar otras 3 por si algún miembro del equipo no llegaba a los requisitos mínimos del desarrollo del proyecto.
+
+Ante la funcionalidad a implementar, se realiza una reunión entre todos los integrantes para entender las necesidades y complejidad de la tarea. Una vez se han tomado la información necesaria se decide quien o quienes serán los encargados de realizar el incremento.
+
+Se decidió subdividir al equipo de desarrollo en grupos de dos y cada grupo eligió una de las tareas de las propuestas en el repositorio de código de github de evidentia para implementarla como incremento.
+
+Una vez asignadas las tareas, las cuáles están asignadas por parejas, se pasó a la fase de implementación, en la cual cada pareja debería crear, a partir de la rama master su propia rama para el incremento que incorporara, en este caso deberá seguir el patrón <nombre de el incremento>#<número de issue>  para poder diferenciarla del resto de incrementos.
+
+Ya que se tenía la tarea asignada y la rama creada, la pareja asignada a esa tarea clonó esta rama y comenzó a desarrollar el incremento en su propio IDE elegido. Una vez realizado los suficientes avances y siendo estos funcionales se realizaron commits, los cuales generaría uno de los integrantes de la pareja. En este caso los commits deberían seguir un formato específico para poder comprender que se realizaba en este commit. En este caso los commits empezaran con el tipo de commit que era:
+
+-feat: en caso de ser funcionalidades nuevas.
+-style: en caso de reestructuración de código.
+-refact: en caso de refactorización de código.
+-test: en caso de añadir código.
+-fix: en caso de corrección de un error.
+
+Tras ese inicio se especificará en el menor número de palabras posible que era lo que realiza el commit.
+
+Durante la fase de implementación, cuando algún grupo de dos se encontró con algún problema o incidencia y necesitó ayuda, lo comunicó al resto del equipo de desarrollo e inició el proceso de gestión de incidencias si era pertinente.
+
+La gestión de incidencias ha jugado un papel importante en el desarrollo, ya que ha permitido formalizar y dejar constancia de los inconvenientes que han ido surgiendo.
+Se ha usado un tablero en GitHub donde se han ido subiendo las incidencias y cada una de ellas contenía los pasos reproducidos por quien encontró la incidencia para llegar a ella, la respuesta esperada y la obtenida realmente, y las versiones pertinentes de los diferentes entornos involucrados.
+También se han usado etiquetas que proporcionan información extra de un vistazo (urgent, non-urgent, won’t fix, need help,etc) y se puede determinar con más facilidad el alcance y el impacto.
+ 
+Con respecto a las pruebas de cada funcionalidad, cada pareja ha desarrollado las pruebas de su incremento asignado. Todas al final del desarrollo de la misma. Tras comprobar el correcto funcionamiento de estas, se hizo commit y push sobre el repositorio. Cuando se terminó, los revisores dan su aprobación de las pruebas y se realizó el merge, dando por terminada la issue.
+
