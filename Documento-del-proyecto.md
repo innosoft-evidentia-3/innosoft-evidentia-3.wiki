@@ -53,9 +53,9 @@ Este proceso se produce con casi todos los cálculos de este controlador y su re
 
 * Time Tracker:
 Para la realización de esta issue en primer lugar se creó en la base de datos la tabla tasks, la cual consta de los siguientes atributos:
-+ ID: Clave primaria que identifica a la tarea
+> ID: Clave primaria que identifica a la tarea
 
-+ Title: Título de la tarea
+> Title: Título de la tarea
 
 > Description: Descripción que detalla que en que se está trabajando con esta tarea
 
@@ -108,3 +108,23 @@ También se han usado etiquetas que proporcionan información extra de un vistaz
  
 Con respecto a las pruebas de cada funcionalidad, cada pareja ha desarrollado las pruebas de su incremento asignado. Todas al final del desarrollo de la misma. Tras comprobar el correcto funcionamiento de estas, se hizo commit y push sobre el repositorio. Cuando se terminó, los revisores dan su aprobación de las pruebas y se realizó el merge, dando por terminada la issue.
 
+# Entorno de desarrollo
+
+El entorno de desarrollo que hemos usado depende del miembro del equipo, la mayoría de los miembros trabajaron con Docker desde Windows 10, sin embargo, también algunos miembros hicieron uso de Docker desde Ubuntu 20.04 LTS.
+
+Para la instalación de Evidentia en nuestra máquina en Windows hemos clonado el repositorio con el comando “git clone https://github.com/drorganvidez/evidentia.git evidentia” y realizamos la instalación manual de Laradock.
+Para la instalación manual primeramente tuvimos que descargar Docker y crearnos una cuenta, una vez con Docker instalado, se comenzó con la instalación mediante los comandos “cd laradock“ y ”cp env.example .env”, posteriormente se accedió al espacio de trabajo con los comandos “docker exec laradock_workspace_1 rm -f composer.lock” y ”docker exec laradock_workspace_1 composer install” con esto podríamos actualizamos el composer. Por último tendríamos que inicializar la base de datos, para ello ejecutamos el comando “docker exec laradock_workspace_1 php artisan evidentia:start docker” y la instanciamos “docker exec laradock_workspace_1 php artisan evidentia:instance”. Para el correcto funcionamiento habría que generar una nueva key ”docker exec laradock_workspace_1 php artisan key:generate” y actualizar la caché “docker exec laradock_workspace_1 php artisan config:cache”.
+
+Una vez ejecutados la serie de comandos mencionada los miembros del equipo pudieron desplegar en docker evidentia para su posterior modificación. Para comprobar que todo se ejecutó con éxito accedimos al http://localhost/ en nuestro navegador.
+
+Por otra parte, para la instalación de Evidentia en nuestra máquina de Ubuntu se siguieron los siguientes pasos. 
+Primero, se creó una carpeta en el equipo y se clonó en ella el repositorio original de Evidentia de David. 
+Luego, se siguieron los pasos de la la wiki del repositorio de David: 2. Despliegue en local usando Docker [https://github.com/drorganvidez/evidentia/wiki/2.-Despliegue-en-local-usando-Docker](https://github.com/drorganvidez/evidentia/wiki/2.-Despliegue-en-local-usando-Docker) 
+
+En la sección 3.2 y 3.3 vienen explicados detalladamente los pasos a seguir para instalar todo lo necesario para trabajar en el desarrollo de Evidentia en local.
+
+Una vez seguidos todos los pasos, hubo que consultar un número considerable de veces el apartado 4. Problemas Típicos para resolver todos los errores y conflictos que se encontraron.
+
+Una vez desplegado Evidentia (versión original de David), lo único que hubo que hacer fue sustituir los archivos “git” que hacían referencia a la versión de David para poder usar esa configuración con nuestro fork Innosoft-evidentia-3.
+
+Así, todos los miembros del equipo de desarrollo fueron capaces de desplegar Evidentia.
