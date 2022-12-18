@@ -53,11 +53,11 @@ Este proceso se produce con casi todos los cálculos de este controlador y su re
 
 * Time Tracker:
 Para la realización de esta issue en primer lugar se creó en la base de datos la tabla tasks, la cual consta de los siguientes atributos:
->  ID: Clave primaria que identifica a la tarea
+1. ID: Clave primaria que identifica a la tarea
 
-> Title: Título de la tarea
+2. Title: Título de la tarea
 
->>  Description: Descripción que detalla que en que se está trabajando con esta tarea
+3. Description: Descripción que detalla que en que se está trabajando con esta tarea
 
 4. Hours: Horas empleadas realizando la tarea
 
