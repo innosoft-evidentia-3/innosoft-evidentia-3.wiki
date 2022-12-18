@@ -57,7 +57,7 @@ Para la realización de esta issue en primer lugar se creó en la base de datos 
 
 > Title: Título de la tarea
 
->  Description: Descripción que detalla que en que se está trabajando con esta tarea
+>>  Description: Descripción que detalla que en que se está trabajando con esta tarea
 
 4. Hours: Horas empleadas realizando la tarea
 
