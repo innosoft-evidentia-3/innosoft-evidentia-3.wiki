@@ -54,13 +54,21 @@ Este proceso se produce con casi todos los cálculos de este controlador y su re
 * Time Tracker:
 Para la realización de esta issue en primer lugar se creó en la base de datos la tabla tasks, la cual consta de los siguientes atributos:
 > ID: Clave primaria que identifica a la tarea
+
 > Title: Título de la tarea
+
 > Description: Descripción que detalla que en que se está trabajando con esta tarea
+
 > Hours: Horas empleadas realizando la tarea
+
 > User id: Usuario que la realiza
+
 > Committee Id: Comité asociado a la tarea 
+
 > Start date: Fecha en la que se ha comenzado la tarea
+
 > End date: Fecha del momento en el que se ha terminado de realizar la tarea
+
 Esta entidad “tasks” es la que contendría en un futuro toda la información relativa a una tarea. Posteriormente se creó la vista “list.blade.php” en la carpeta “resources/views/task” que mostraría toda la información relativa a la creación de una tarea, que estaría compuesto por el título y descripción de la tarea a crear y un cronómetro que marca el tiempo transcurrido. Además esta vista incluiría en un futuro el listado de las tareas creadas por el usuario y su exportación en los formatos csv, xlsx y pdf, en el que, para el funcionamiento de estas exportaciones, se creó el archivo “MyTaskExport.php”. El listado de tareas permite acceder, mediante un click sobre una tarea específica, a una vista detallada (“view.blade.php”) de la tarea seleccionada donde se permite al usuario mediante dos botones editar todos los atributos relevantes de la tarea y su borrado. 
 Se creó el archivo “edit.blade.php”, el cual consistía en una vista que permitía al usuario editar la tarea. En este formulario de edición, se comprueban las restricciones antes de realizar las modificaciones, entre ellas, se comprueba que la fecha fin de la tarea no es anterior a la fecha inicio, se restringe que el título o la descripción no esté en blanco, y se calcula la duración de la tarea en base a la fecha inicio y la fecha fin.
 Para tanto la creación, como la edición, borrado y listado de las tareas fue necesario la creación del archivo “TaskController.php” el cual, mediante distintas funciones, permitiría el correcto funcionamiento y comprobación de las funcionalidades anteriormente descritas.
