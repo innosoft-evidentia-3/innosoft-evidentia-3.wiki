@@ -8,7 +8,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Martínez Martínez, Gonzalo](https://github.com/gonmarmar5) | 60 | 10 | 724 | 6 | 1 | Se propone implementar una herramienta de seguimiento de tiempo estilo Clockify, que permita crear una nueva tarea y empezar a correr el reloj, parar en cualquier momento y generar un informe 
 [Parrilla Bascón, Pedro](https://github.com/pedparbas) | 60 | 9 | 488 | 5 | 1 | Implementar un File Manager que permita ver todos los archivos de todas las evidencias subidos por un alumno. Permitir a un profesor verificar las pruebas de las evidencias para liberar cuota de disco ocupada por el alumno.
 [Vázquez Ortiz, Álvaro](https://github.com/alvvazort) | 60 | 13 | 724 | 6 | 1 | Se propone implementar una herramienta de seguimiento de tiempo estilo Clockify, que permita crear una nueva tarea y empezar a correr el reloj, parar en cualquier momento y generar un informe 
-**TOTAL** | 360 | 58 | 3777 | 25 | 4 | Descripción breve 
+**TOTAL** | 360 | 58 | 3895 | 30 | 4 | Descripción breve 
 
 # Resumen ejecutivo
 
