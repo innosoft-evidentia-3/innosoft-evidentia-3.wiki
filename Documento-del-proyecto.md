@@ -66,7 +66,8 @@ Se creó el archivo “edit.blade.php”, el cual consistía en una vista que pe
 Para tanto la creación, como la edición, borrado y listado de las tareas fue necesario la creación del archivo “TaskController.php” el cual, mediante distintas funciones, permitiría el correcto funcionamiento y comprobación de las funcionalidades anteriormente descritas.
 Mientras se desarrollaba el modelo y las funcionalidades se fueron realizando diferentes test (test/Feature/TaskTest.php) que permitieron que no se cometiesen errores durante el desarrollo y comprobar el correcto funcionamiento del mismo.
 
-* Visión global del proceso de desarrollo
+# Visión global del proceso de desarrollo
+
 Para seguir el proceso de desarrollo seguido durante la realización de este proyecto, se expondrá como se ha seguido el procedimiento general para cada uno de los incrementos realizados. 
 
 Antes de comenzar a implementar se realizó una reunión para decidir las issues que se iban a realizar, sacadas de https://github.com/drorganvidez/evidentia/issues, y al elegirlas, optamos por realizar 3 y dejar otras 3 por si algún miembro del equipo no llegaba a los requisitos mínimos del desarrollo del proyecto.
