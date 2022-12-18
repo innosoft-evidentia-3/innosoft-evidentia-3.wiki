@@ -4,11 +4,21 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Galván López, Carmen](https://github.com/carmengl00) | 60 | 12 | 744 | 6 | 1 | Integrar un tablero Kanban 
 [Gómez Gómez, Miguel Ángel](https://github.com/migueegomez7) | 60 | 12 | 744 | 6 | 1 | Integrar un tablero Kanban 
-[Gómez Ramírez, Juan Carlos](https://github.com/juagomram) | 60 | 6 | 491 | 1 | 1 | Implementar un Dashboard para el profesor que le permita ver estadísticas de la instancia sobre los datos generados de esa jornada
+[Gómez Ramírez, Juan Carlos](https://github.com/juagomram) | 60 | 6 | 491 | 5 | 1 | Implementar un Dashboard para el profesor que le permita ver estadísticas de la instancia sobre los datos generados de esa jornada
 [Martínez Martínez, Gonzalo](https://github.com/gonmarmar5) | 60 | 10 | 724 | 6 | 1 | Se propone implementar una herramienta de seguimiento de tiempo estilo Clockify, que permita crear una nueva tarea y empezar a correr el reloj, parar en cualquier momento y generar un informe 
 [Parrilla Bascón, Pedro](https://github.com/pedparbas) | 60 | 9 | 488 | 5 | 1 | Implementar un File Manager que permita ver todos los archivos de todas las evidencias subidos por un alumno. Permitir a un profesor verificar las pruebas de las evidencias para liberar cuota de disco ocupada por el alumno.
 [Vázquez Ortiz, Álvaro](https://github.com/alvvazort) | 60 | 13 | 724 | 6 | 1 | Se propone implementar una herramienta de seguimiento de tiempo estilo Clockify, que permita crear una nueva tarea y empezar a correr el reloj, parar en cualquier momento y generar un informe 
 **TOTAL** | 360 | 62 | 3895 | 30 | 4 |  
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+
+*Horas: número de horas empleadas en el proyecto
+*Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+*LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+*Test: solo contar los test realizados por el equipo nuevos
+*Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+*Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
 
 # Resumen ejecutivo
 
