@@ -128,3 +128,9 @@ Una vez seguidos todos los pasos, hubo que consultar un número considerable de 
 Una vez desplegado Evidentia (versión original de David), lo único que hubo que hacer fue sustituir los archivos “git” que hacían referencia a la versión de David para poder usar esa configuración con nuestro fork Innosoft-evidentia-3.
 
 Así, todos los miembros del equipo de desarrollo fueron capaces de desplegar Evidentia.
+
+# Ejercicio de propuesta de cambio
+
+El cambio que proponemos consiste en añadir un nuevo estado de una evidencia que correspondería con la aceptación de las evidencias por parte del tutor asignado de la asignatura, de tal forma que el alumno pueda visualizar de manera gráfica si el profesor acepta las evidencias subidas. Para realizar el cambio que proponemos habría que añadir un estado más en el apartado “Estado” de la sección “Mis Evidencias” y añadiendo un botón para que el profesor pueda cambiar el estado, así como, añadir alguna nota a la evidencia en caso de ser necesario.
+
+Para la realización de este cambio, se crearía una issue que explicase el cambio que se va a realizar, sería necesario la creación de una rama con nombre “estado-profesor#número issue”. Se realizaría el código en esa rama, subiéndolo con git add y git commit -m “(Descripción del commit utilizando la plantilla de nuestra política de commits)”. Por último, cuando la issue se haya completado, se moverá en el tablero kanban del proyecto a por validar, se creará una pull request hacia master y se asignará un revisor. Cuando el revisor verifique que la tarea se ha completado correctamente, se aceptará la pull request y el cambio estará implementado en master.
