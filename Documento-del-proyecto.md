@@ -137,3 +137,5 @@ Para la realización de este cambio, se crearía una issue que explicase el camb
 
 # Conclusiones y trabajo futuro
 
+En conclusión, podemos destacar varios aspectos del desarrollo del trabajo. Entra la dificultad de tomar un proyecto ya desarrollado, sin conocer su estructura inicialmente ni el lenguaje en profundidad. Nos habría gustado alguna práctica relacionada con nuestro proyecto, ya que están enfocadas a Decide. El trabajo ha sido muy llamativo al pensar que nuestras funcionalidades podrían estar potencialmente en la aplicación principal, que se usa para la asignatura, lo cual ha sido un incentivo para el trabajo.
+
