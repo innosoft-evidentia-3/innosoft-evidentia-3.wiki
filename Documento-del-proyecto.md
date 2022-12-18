@@ -88,15 +88,15 @@ Una vez asignadas las tareas, las cuáles están asignadas por parejas, se pasó
 
 Ya que se tenía la tarea asignada y la rama creada, la pareja asignada a esa tarea clonó esta rama y comenzó a desarrollar el incremento en su propio IDE elegido. Una vez realizado los suficientes avances y siendo estos funcionales se realizaron commits, los cuales generaría uno de los integrantes de la pareja. En este caso los commits deberían seguir un formato específico para poder comprender que se realizaba en este commit. En este caso los commits empezaran con el tipo de commit que era:
 
--feat: en caso de ser funcionalidades nuevas.
+* feat: en caso de ser funcionalidades nuevas.
 
--style: en caso de reestructuración de código.
+* style: en caso de reestructuración de código.
 
--refact: en caso de refactorización de código.
+* refact: en caso de refactorización de código.
 
--test: en caso de añadir código.
+* test: en caso de añadir código.
 
--fix: en caso de corrección de un error.
+* fix: en caso de corrección de un error.
 
 Tras ese inicio se especificará en el menor número de palabras posible que era lo que realiza el commit.
 
